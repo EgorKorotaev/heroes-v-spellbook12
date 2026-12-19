@@ -69,5 +69,5 @@ Working on the book
   Then test Save/Load and network/lobby behavior separately if claimed.
 
 Licensing
-  Our code/documentation: MIT. Game-derived output resources retain their
+  Our code/documentation: MITNC-1.0. Game-derived output resources retain their
   separate provenance; see NOTICES.txt. No full game files belong in Git.

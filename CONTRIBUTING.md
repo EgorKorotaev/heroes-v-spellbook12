@@ -94,7 +94,7 @@ python3 -m venv .venv
 игровой EXE на диске. Сохраняй причины решений в ADR, включая неудачные пробы.
 Не загружай в Git игровые бинарники и пользовательские данные.
 
-Оригинальный код и документация принимаются под MIT; лицензия не переносится
+Оригинальный код и документация принимаются под MITNC-1.0; лицензия не переносится
 на чужие игровые ресурсы. Указывай авторство и происхождение заимствований.
 Агентские коммиты должны явно называть агента автором и коммиттером.
 
@@ -109,4 +109,4 @@ Screenshots or short clips help. Never upload full game files or personal profil
 For code contributions, read [BUILD.txt](docs/BUILD.txt),
 [AI-HANDOFF.txt](docs/AI-HANDOFF.txt) and the ADR index first. Make a focused PR,
 state what was tested, preserve exact-build guards and use isolated live tests.
-Original contributions use MIT; game resources retain their own provenance.
+Original contributions use MITNC-1.0; game resources retain their own provenance.

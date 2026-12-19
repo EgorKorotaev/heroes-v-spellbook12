@@ -44,7 +44,7 @@ The mod is provided AS IS, without warranty. To the extent permitted by
 applicable law, the authors and copyright holders of our code are not liable
 for damages, data loss or other consequences of installing or using the mod.
 Use it at your own risk; back up your profile, saves and affected game setup
-before the first installation. Full terms: LICENSE.txt (MIT).
+before the first installation. Full terms: LICENSE.txt (MITNC-1.0).
 This is an unofficial community project. Network play, LAN and multiplayer
 game distributions are untested; launch integration with H5Lobby is absent.
 
@@ -62,5 +62,5 @@ full archives or personal profiles. CONTRIBUTING.md in the source explains
 testing, code contributions and Pull Requests.
 
 Developer source: docs/BUILD.txt, docs/AI-HANDOFF.txt and docs/adr/README.md.
-Original project code is MIT; game-derived resources have separate provenance
+Original project code is MITNC-1.0; game-derived resources have separate provenance
 described in NOTICES.txt. No original game EXE, DLL or full archive is included.
